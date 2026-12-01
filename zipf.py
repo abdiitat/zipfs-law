@@ -39,8 +39,6 @@ while valid != True:
     except:
         print("\nInvalid input; please try again\n")
 
-#print(full_text[:10000000000000])
-
 word_freq = {}
 
 current_str = ""
